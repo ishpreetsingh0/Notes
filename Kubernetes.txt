@@ -3569,3 +3569,37 @@ kuberctl scale --replicas=3 rc/rcex replicationcontroller "rcex" scaled
 kubectl get pods -l app=sise -o wide -w
 
 kubectl port-forward service/<service-name> -n <namespace> <local-port>:<service-port>
+
+
+
+---------------------------------------------------------------------------------------------
+Kubernetes key commands map:
+1. Cluster management:
+>> kubectl cluster-info
+>> kubectl config
+>> kubectl version
+>> kubectl get nodes
+>> kubectl get pods
+>> kubectl get services
+
+2. Pod Management:
+>> kubectl create pod
+>> kubectl get pods
+>> kubectl describe pod
+>> kubectl logs
+>> kubectl exec
+>> kubectl delete pod
+
+3. Resource Monitoring:
+>> kubectl top nodes
+>> kubectl top popds
+>> kubectl get quota
+>> kubectl describe
+
+4. Service Management:
+>> kubectl create service
+>> kubectl get services
+>> kubectl expose
+>> kubectl describe service
+>> kubectl delete service
+>> kubectl port-forward

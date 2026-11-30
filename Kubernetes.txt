@@ -3603,3 +3603,31 @@ Kubernetes key commands map:
 >> kubectl describe service
 >> kubectl delete service
 >> kubectl port-forward
+
+5. Configuration and Secrets:
+>> kubectl create configmap
+>> kubectl get configmaps
+>> kubectl create secret
+>> kubectl get secrets
+>> kubectl describe configmap
+>> kubectl describe secret
+
+6. Deployment Management:
+>> kubectl create deployment
+>> kubectl get deployments
+>> kubectl scale
+>> kubectl rollout status
+>> kubectl rollout history
+>> kubectl delete deployment
+
+7. Namespace Management:
+>> kubectl create namespace
+>> kubectl get namespace
+>> kubectl describe namespace
+>> kubectl delete namespace
+>> kubectl apply -n <namespace>
+>> kubectl switch -n <namespace>
+
+1. server side dry run
+>> kubectl apply -f your-manifest.yaml --dry-run=server
+>> kubectl apply -f your-manifest.yaml --dry-run=client
